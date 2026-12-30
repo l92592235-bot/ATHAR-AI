@@ -1,0 +1,6 @@
+{
+  "name": "ATHAR AI | مستشار العطور التفاعلي",
+  "description": "مستشار عطور تفاعلي فاخر مدعوم بالذكاء الاصطناعي لاكتشاف العطر المثالي وتخصيص هوية متجر العطور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
